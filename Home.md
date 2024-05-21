@@ -114,4 +114,141 @@ Temos o isolamento de usuário
 
 Aqui podemos definir a pasta que o usuário irá acessar
 ![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/23067ee2-8cd5-4902-a764-d5b5952f8d1f)
-Esse configuração depende do ambiente de trabalho, no nosso caso podemos deixar a opção padrão. 
+Essa configuração depende do ambiente de trabalho, no nosso caso podemos deixar a opção padrão. 
+
+Com isso concluímos o FTP 
+
+Em IIS, começamos com Autenticação 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/e0d33dcd-8e6c-4129-81c2-18ce8bc43769)
+Por padrão estará habilitado a autenticação anônima, nós habilitaremos a autenticação básica e a autenticação do windows 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/5dde494f-961d-4ecc-bc24-b58c1d49cb28)
+Clicamos na autenticação e depois em Enable em actions. 
+Isso oferece mais segurança quando o usuário foi acessar determinados lugares 
+
+Em regras de autorização 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/46394ba6-965f-444f-a720-688b74978320)
+Assim como no FTP definimos as pessoas ou grupos que podem ou não podem acessar determinados serviços 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/03b714e7-af48-467e-bee5-5bd2816cd7be)
+
+Em compressão 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/3a116dc9-2228-4e8e-a24c-d62cb155b1ae)
+Trata-se da resposta do site, sua configuração pode melhorar a performasse, nos deixaremos padrão 
+ 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/3f2f5489-c8a1-4455-b3ff-027ad8f64aef)
+
+Em documento padrão 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/6607370f-b754-4961-9dd4-0a4b275ea2e5)
+
+Podemos ver quais os tipos de arquivos são aceitos no servidor web
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/439ae5dd-d04f-4682-8284-672e49ed6ccb)
+
+Não mexeremos em nada 
+
+Em navegação de diretório 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/268f6e67-64a7-4935-85e5-f62d4c46cea1)
+
+Podemos configurar como as pastas de diretório aparecerão no servidor web, nessa configuração ele vai restringir o acesso há pastas sem arquivo index, vamos deixar como está 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/9e80f4d7-b332-49ea-a31f-38b607b6135c)
+
+Em página de erros 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/addc9914-0f24-4998-a668-155399f94863)
+
+Nos dá a opção de customizar as páginas de erro
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/46558c22-8e09-49be-9582-9877e1085fe5)
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/c2373f9d-ad30-4a63-8483-328584186d82)
+
+Nas páginas podemos configurar alguns sites proibidos de serem acessados e emitir o erro correspondente.
+
+Em regras de rastreamento de solicitação com falha (failed request tracking rules) 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/45ce8056-ec6f-42e3-8ed3-3fecef5ccb87)
+
+Iremos em action e clicamos em add
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/cf3d4c88-cab9-4343-994f-b69692b574f1)
+Next
+
+Definimos o código de status 404 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/b119f927-a0a4-4ac7-aefc-a5e900f71533)
+Next
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/10a64979-abdc-489f-9110-e931d2f3a924)
+Finish
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/79c7db7b-3ab0-41ea-b0a7-ac8d58adbced)
+
+
+Em mapeamento 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/5afda82a-b45f-4d7f-8ae4-feb443aca4d6)
+
+Não mexeremos 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/684bbf57-f267-419b-af18-f0e6ad0a63ad)
+
+Em redirecionamento HTTP
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/1b405fd0-e61e-479e-a82a-ccbf63de05e7)
+
+Podemos definir um redirecionamento baseado no que está sendo acessado, não mexeremos pois não é muito prático
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/33bfed44-1c78-445a-aa36-38c0cbd0c36a)
+
+Em cabeçalhos de resposta HTTP, não mexeremos 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/8aed00ae-b86c-4b32-80f2-b44d963b849a)
+
+Em endereço Ip e restrição de domínio 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/904ea118-cc47-428d-8d37-21ed203242a1)
+
+Trata-se dos ips de bloqueio e acesso, adiciona-se as mesmas configurações do FTP
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/89d6c8ad-6859-44e6-818b-7a77e1590d72)
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/23320d0f-f41b-4174-aa64-7577b45d2e23)
+
+Em logging 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/cfff0409-c7d0-4462-84a2-fb5766a1fd82)
+
+Semelhante ao FTP 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/1835661c-f0e4-46af-a9a2-26bf0f58b13e)
+
+Em MIME types 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/8f08893c-7a2e-48e6-9bb7-643f5e894a88)
+
+Vemos os arquivos que são reconhecidos, na página, pela extensão 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/f63d0ce8-36d5-4349-a2b8-9dc335c5498e)
+Não adicionaremos nenhum 
+
+Em módulos, não mexeremos, mas lá podemos adicionar novos documentos reconhecíveis 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/6ee9bfcd-7550-4631-9e04-637ab767f63e)
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/bf72ffdd-6cb3-4892-9613-e3f299caba84)
+
+Em cache de saída 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/755108c0-87cb-42d7-8ec8-dd6b2aa28a7d)
+
+Podemos configurar a extensão, o tempo de monitoramento
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/38beb221-b2d6-455b-8c30-6ef4fb22ae7b)
+
+Não mexeremos 
+
+Em filtro de pedido 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/1992ee4a-a34a-4643-bdfc-bb55f1392498)
+
+Podemos fazer alguns bloqueios 
+Neste exemplo, o bloqueio de extensões 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/fcf8fb96-3ab8-44e4-a497-cb84f12255f6)
+
+Em certificados, não mexeremos 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/7d4738a0-6f2b-4fc6-af5d-7d09c80cd916)
+
+Em processos de trabalho, vemos os processos do servidor web, podemos fazer monitoramento de acesso 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/eea2832b-7356-4f4b-a9e8-54138a4283c4)
+
+Nos 3 últimos deixaremos as configurações padrão 
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/21f9dd36-7644-4f01-a1b1-68dd5914d7bd)
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/51ae78b8-3523-48a8-8c5c-e34d49754815)
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/a2d5986f-8c8f-4668-910e-660d18a99557)
+
+
+
+
+
+
+
