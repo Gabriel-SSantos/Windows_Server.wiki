@@ -246,8 +246,12 @@ Nos 3 últimos deixaremos as configurações padrão
 
 ![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/a2d5986f-8c8f-4668-910e-660d18a99557)
 
+Com isso temos todas as configurações de serviço web que o windows oferece. 
+Podemos dar um restart e fechar a janela  
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/2936f2e6-3021-4e93-8670-c7b905f2a7fe)
 
 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/ad89adf8-40f5-4e9d-b3f3-915cc02270d4)
 
 
 
