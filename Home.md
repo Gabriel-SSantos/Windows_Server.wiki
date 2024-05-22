@@ -253,6 +253,68 @@ Podemos dar um restart e fechar a janela
 
 ![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/ad89adf8-40f5-4e9d-b3f3-915cc02270d4)
 
+###Servidor de Arquivos
 
+Voltando para instalar um novo serviço, repetimos o procedimento 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/043ef217-f5e8-4808-87fe-7f1b0f73bdc6)
 
+Apertamos Next nas telas seguintes até Server Roles 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/ab082dc6-1d78-4b36-9696-b91533c7696b)
 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/925754f6-12aa-45c7-bd72-c5fd190f3bb8)
+
+Procuraremos pelo serviço File and Storage Services e seguiremos conforme a marcação 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/882b7280-c724-4ceb-a699-2a7037858320)
+
+File Server para gerenciar pastas compartilhadas e permitir o acesso remoto partir da rede
+File Server Resource Manager ele gera um app com ferramentas de gerenciamento 
+Os outros recursos são baseados em sistemas de arquivos distribuídos, marcamos apenas os de servidor de arquivo natural.
+
+Podemos seguir até a tela de instalação, apertando em Next para as telas que aparecerem.
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/62c19b91-03cd-498f-ba49-2debe0fd7cb0)
+Clicamos em Install
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/0c786bae-fac4-47cf-adeb-925ae12ac447)
+Terminada a instalação, clicamos em close e partimos para configurar o novo serviço 
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/fb7c6809-60d2-4666-af41-7c9c957270e3)
+Em file and Storage Services podemos configurar 
+Aqui podemos criar pastas compartilhadas 
+
+Em tools podemos encontrar o File Server Resource Manager que foi instalado 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/830fa52c-581f-49fb-953c-6d20e5906b3d)
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/23c83c2e-32c6-4058-8ee8-78785160a9ec)
+
+Podemos gerenciar melhor as permissões, quanto de espaço, quais arquivos podem ficar, quais extensões podem ser adicionadas.
+
+Podemos ver nesse exemplo, aqruivos proibidos de serem adicionados nas pastas do servidor 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/b52c138d-565a-44d5-88b9-25fc80799d64)
+
+Clicando com o botão direito em um dos bloqueios, podemos editar as propriedades 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/a144b185-303a-4495-abb3-740f1dacaefc)
+
+Uma delas, em report nos permite habilitar a emissão de relatórios, marcaremos todas as opções 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/24025afa-6292-41f8-bc46-282aaf171219)
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/b7780fa8-769c-46d6-9929-5f306cb0bf73)
+
+Finalizado, clica em Ok
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/06b10fdd-d19d-478a-80f8-56de87f315e2)
+
+Na janela que aparecer marca a opção de aplicar para todos, depois Ok
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/ac92ce06-c993-4cf6-a57d-8f8420b0f7b7)
+
+Em Storage Reports Management 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/756ddd4a-6329-4622-a4f0-a2245e3f290a)
+
+Podemos ver o acesso dos usuários aos arquivos, uma funcionalidade útil em ambiente de produção.
+
+Podemos fechar essa tela e voltar, vamos criar as pastas compartilhadas
+Clicamos no link azul 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/691027b8-bfd4-4352-98de-9b025e97c11b)
+
+Na nova janela, escolheremos SMB Share - Avanced 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/49221691-12e5-4f78-af62-d14afc71c6dc)
+Next
