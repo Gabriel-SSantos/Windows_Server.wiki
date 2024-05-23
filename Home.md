@@ -318,3 +318,129 @@ Clicamos no link azul
 Na nova janela, escolheremos SMB Share - Avanced 
 ![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/49221691-12e5-4f78-af62-d14afc71c6dc)
 Next
+
+Na página seguinte ele pede para indicarmos a pasta que será usada, podemos indicar o volume em caso de aplicação real, recomenda-se usar um volume externo para usar como backup dos dados que será gerados no servidor
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/bdbd391d-c0b4-4f03-8b70-22bdf3585155)
+
+Nós iremos indicar um caminho
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/4eadc970-6eb5-4167-9ef4-5d1d540a01d8)
+
+clicando em Browse podemos acessar as pastas 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/c0c3c331-3646-41b1-8a5c-280b02cd463d)
+
+iremos criar uma pasta específica para ser compartilhada 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/9dd8c36f-0430-4f22-95b7-992b569ad4ce)
+Selecionaremos ela, após isso, Next
+
+Ele  mostra o nome, nós dá a opção de escrever uma descrição, mostra o caminho e o caminho de compartilhamento remoto. Next
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/9c5bc31b-22aa-4d34-ae6f-49a29a19af6b)
+
+Na tela seguinte deixaremos marcado o cache e a criptografia 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/e9819e17-6ff2-47ea-b0c5-f9f12d7aa9a4)
+Next
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/27eab5e8-f89c-4e31-9ef1-08469063dab1)
+Aqui ele mostra as permissões de leitura, escrita e execução de pastas de cada grupo, por uma questão expansiva, alterar os grupos permitidos.
+clicamos em Custumize permissions
+Desfaremos as configurações clicando em disable inheritance
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/9a324369-8e07-4488-ac60-d4e44cdd02b6)
+
+Clicamos na segunda opção
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/fb812caf-0e58-44d2-9015-386e8eeb6627)
+
+Deixando deste jeito
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/161471fd-773a-468e-9f2b-06e589d00a3d)
+
+Agora adicionaremos as permissões corretamente, clicamos em add
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/476363c4-abeb-49c5-b75e-a46d673ad3cd)
+select a principal
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/a7739803-392f-46f8-92a0-c399aa4e9bc9)
+advanced
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/3879d90a-44bc-40e5-b1b5-1160affbc8f6)
+Find Now
+Procuraremos por administradores e clicaremos em OK
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/d48ebb43-6682-4d9f-ad4d-757a8c1959e4)
+
+Novamente, OK
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/9acb5b43-2796-4439-9da1-756f4dce56b5)
+
+Marcaremos a opção full control e clicaremos em OK, finalizando dessa forma
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/485ada1a-de43-4dba-bb52-6f278a572923)
+
+Agora repetiremos o processo para os outros, adicionaremos users 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/01ecbef0-8aca-430f-8389-78d4165d4ffc)
+
+Com permissão total 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/7e969576-5ee4-477f-9e9a-62664f49e574)
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/15d726bd-3de3-4fc0-b30c-e1f40683117b)
+Daremos agora apply e OK, finalizando dessa forma 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/26626f26-2dfd-4efc-b610-f8eea4c0c370)
+Next
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/7d72cd1c-7788-40bb-86c4-f609062b0a84)
+Não mexeremos aqui, Next
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/d97908e6-bf4b-471e-b8e8-54467121f217)
+Aqui podemos definir as quotas, mas não mexeremos, Next
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/a50667b8-dcee-40cb-a418-20a9e51051fb)
+Um resumo do que foi feito, clicamos em create
+
+Finalizando dessa forma 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/aa755f88-4955-403a-a79f-6c2629cfe200)
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/2873c159-cffb-4081-b8a9-fcc5836ebd3e)
+
+Agora precisaremos repetir esse processo para outras pastas do nosso servidor, clicando com o botão direito do mouse, faremos uma New Share
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/bc7002c1-6494-4ca3-a68f-d8cb1b284527)
+O processo será semelhante
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/c3e4866e-135e-48fa-91f5-cf7fe93932f9)
+Criaremos uma pasta dentro de COMPARTILHADA, a pasta do setor de T.I.
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/6e80a0a4-a851-4a23-a6d9-eb49dd3881dd)
+Nessa tela faremos outra customização 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/4937bd48-5853-40a7-8caa-2642cf03f179)
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/273e2e0d-d357-4a1b-b557-d5b0c80d18d8)
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/f001c4ad-091f-4be2-8a4d-299470bb8395)
+Deixaremos somente a administração, com acesso total
+terminamos T.i.
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/5bc64163-65ee-41e9-b3e5-bcce242d6560)
+
+Acessando o diretório, iremos em COMPARTILHADA e criaremos uma pasta RECEPCAO 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/aac54a0b-7d81-41ce-b3fc-23151eba6445)
+
+Em tools, acessaremos o File Server Resource Manager
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/b731cc6a-3192-42cf-bb8f-bd5b3db20631)
+
+Vamos até File Screens 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/bc5c32e5-e9be-499a-b705-bf09c5f6cd52)
+Depois do outro lado em Create File Screen
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/78cdd671-8975-4e3f-9f98-d6412893b5d8)
+
+Vamos configurar alguns bloqueios na nossa nova pasta, indicaremos o caminho correto 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/7dfc6eba-df9c-4aa4-b601-77bfafa5f362)
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/c1d51717-753a-4450-b9dd-604ad6280d56)
+
+marcaremos estes três bloqueios 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/aaa5bf8a-4c42-4bfa-b068-9d2e154b4fbc)
+
+Depois vamos em event log
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/f8971f40-1ec2-4712-a1a9-c893bb10571f)
+Deixaremos assim
+Depois em Report
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/11c7929e-aeeb-4e31-a151-e8c792783528)
+Deixaremos assim com todos os relatórios marcados 
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/db0b691d-57eb-4ff6-ac34-66dfaa7e6b7b)
+create
+
+Ele pergunta se desejamos salvar o modelo
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/f7b956a3-7e56-433b-af78-156c233ff981)
+Nomearemos e damos OK
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/2b23209e-b491-418d-aeb7-e51a58277420)
+Configuramos algumas medidas de segurança, impedirá que essa grupo acesse/baixe determinados arquivos  
+
+Terminamos as pastas compartilhadas
+
+### Próximo
+
+
+
