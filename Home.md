@@ -440,7 +440,13 @@ Configuramos algumas medidas de segurança, impedirá que essa grupo acesse/baix
 
 Terminamos as pastas compartilhadas
 
-### Próximo
+### Servidor de Impressão e Documentos 
+
+Vamos adicionar mais um serviço
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/6bdd7c61-b075-41cf-98f0-86bd216e2bea)
+
+
 
 
 
