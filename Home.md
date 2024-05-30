@@ -516,3 +516,117 @@ Finish
 Caso uma nova impressora seja adicionada na rede desse servidor, os drives já estão aqui
 ![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/08c6e270-c7ba-4fdf-9df1-9c1e06f64920)
 
+### DHCP 
+O DHCP é o serviço que entrega endereços de rede para as máquinas conectadas a ela. 
+
+**Aviso** Deve-se ressaltar que não pode haver dois serviços DHCP numa mesma rede, portanto, desconecte-se da rede de internet para evitar que os pacotes DHCP sejam transmitidos para ela. 
+
+Você pode desconectar o cabo de rede ou desconectar nas configurações da máquina virtual.
+
+Voltamos seguindo o mesmo procedimento para instalar o serviço
+
+Aqui escolheremos o DHCP Server
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/4a8daead-843e-4809-9e74-7c638c44b512)
+
+Exportar as configurações 
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/85e3104d-c787-43b8-8d16-c90585a5ca6a)
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/d9ae2713-1766-4674-a489-02006d3f35bd)
+
+Install 
+
+No final, deveremos clicar em Complete DHCP configuration 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/18c52174-08b9-4ad4-9796-a44ecb71d22e)
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/f4b424f0-be16-4312-a9a1-7a04a9ee5119)
+Clicamos em commit para confirmar o que está sendo oferecido 
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/67a84287-ffe1-41ee-a371-409b47e55001)
+Close
+Close
+
+Agora devemos configurar o novo serviço 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/b8370783-2733-48a0-99e4-55525a3d88e5)
+
+Menu Tools > DHCP
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/b47c1e60-736c-42ce-a8d8-d0134c5f7372)
+
+Aqui fazemos as configurações 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/83e08ba5-e32e-4e2a-b71f-cf790dbb5f34)
+
+Clicamos em IPv4 com o botão direito e depois em New Scope
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/21e7edd8-3ea1-4ae8-98a6-be44aa6c8bc9)
+Assim criaremos uma nova faixa. 
+
+Abrirá o instalador, clicamos em Next 
+
+Aqui deveremos inserir o nome, podemos adicionar o nome de preferência 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/21b6f6e4-f02c-4a1c-b262-0c78f444aed4)
+
+Aqui definimos a faixa de rede, deve estar na mesma faixa de rede do servidor, a distribuição dos ip's começa com o último octeto 50 e vai até o 150, totalizando ip para 100 dispositivos. 
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/2992c3b2-8e93-43e8-ad88-caf2330264be)
+
+Next
+
+Aqui será para definir algum ip ou faixa que não poderá ser distribuído 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/db5fed02-adda-4801-90e8-708ecdfd75e8) 
+
+Deixaremos em branco, next 
+
+Aqui configuraremos o tempo 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/807cd2d5-5a7e-4999-b8fb-5d5725eaac1e)
+
+Podemos definir por quanto tempo as máquinas ficarão com aquele ip, é importante considerar a quantidade de dispositivos que podem acessar a rede MOMENTANEAMENTE para que os endereços de ip não fiquem esgotados e alguns terem acesso negado, com o tempo de ip, dispositivos com ip inativo são desconectados e o ip fica liberado para outros se conectarem. 
+
+Colocaremos 7 dias, considerando uma empresa que não tem muitos dispositivos variados. 
+
+Next
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/5e02ccf3-ca8a-49f0-8397-6f11e68517b9)
+
+Ele pergunta se queremos ativar as configurações agora, podemos deixar marcado Yes e prosseguir
+
+Aqui devemos informar o gateway padrão 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/849601e8-9224-4a8e-97e3-885bdf8764b0)
+
+Vamos adicionar 10.0.2.2
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/0b926bbd-4e88-4f68-9334-6eacd5c068a9), clicamos em Add, Next. 
+
+Aqui devemos adicionar o DNS
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/1dde4370-9d48-446d-8915-29e92d526f4f)
+
+Adicionaremos o 1.1.1.1 e o 9.9.9.9, clicamos em Add, esperamos ele fazer a busca
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/86577f3b-80c5-4aa8-b9d4-1fc61fcdab94)
+Podemos clicar em Yes 
+
+Fica dessa forma 
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/a69a5a65-7e6f-4857-ae06-7efedbfff654)
+
+Next
+
+WINS Servers 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/2ef75a67-fe51-486c-ab61-236815432cff)
+
+Não mechemos, Next
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/1593e83c-a61f-4f40-af93-91f7611364b3)
+
+Next
+Finish
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/e7d15f8e-5b30-40d5-b394-fa0d6ea6505c)
+Ele já adicionou o escopo 
+
+Aqui podemos monitorar, editar ou adicionar as configurações. 
+
+Por segurança vamos desativar 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/52bf2cad-6aff-4de5-9585-d55f416c8588)
+
+Finalizamos o DHCP. 
+
+### AD DC
+
