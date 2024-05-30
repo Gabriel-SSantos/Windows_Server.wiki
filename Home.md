@@ -446,7 +446,73 @@ Vamos adicionar mais um serviço
 
 ![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/6bdd7c61-b075-41cf-98f0-86bd216e2bea)
 
+Escolheremos Print and Document Services 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/b8360438-f0af-462c-9a13-07a152a3ae04)
 
+Esse é o servidor de impressão, ele montará um serviço que centralizará as impressoras, com isso ele manterá uma cache de impressão, os drives da impressora ficam no servidor, centralizamos os dados de impressão. 
 
+Aparecerá esta tela informando que vamos precisar adicionar mais recursos, clicamos em Add Features e continuamos 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/a90a61f6-278e-4620-b22c-ad9d938df3c4)
 
+Podemos dar Next até esta tela: 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/d347c073-7221-42fe-9052-77886894dcbd)
+
+Aqui podemos marcar algumas regras de serviço para a impressora, por exemplo scanner enviado para o servidor, imprimir pela internet, etc. Deixarei marcado somente o Print Server. 
+Next. 
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/fdee88cf-e6e6-4a09-bf86-cec1bd95e189)
+Aqui vamos exportar as configurações
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/b1090947-a119-4b17-a201-f65b337e1fa0)
+
+Clicamos em Install 
+
+Ao terminar teremos um novo serviço 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/13c1b4c3-7c57-4634-afab-ac6f043d331f)
+
+Vamos configurar agora! 
+
+No menu tools procuramos por Print Management 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/733a0b71-5d50-4609-aba8-79500b404005)
+
+Aqui podemos gerenciar e configurar o serviço de impressão 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/f92849ea-ae2b-4203-b8f3-6fb662328933)
+ 
+Basicamente não precisamos fazer mais muita coisa, vamos ilustrar como seria adicionar uma impressora
+Clicamos em Printers
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/0f07fff9-dd30-44fe-a504-093becf79e48)
+
+Clicamos com o botão direito e depois em Add Printer... 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/4f008c0a-0cf3-4a83-8cc9-86a7ce0a25c4)
+
+Podemos escolher de que forma vamos adcionar a impressora. 
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/c8188c3f-92f4-42a1-b303-f1307470c48b)
+
+Instalamos o drive 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/fee29265-94b5-4d2b-af30-cd48d0b7680b)
+
+Next
+
+Indicamos qual o modelo da impressora 
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/e963095b-7d21-4d8d-9e57-90b4c3ada60f)
+Next
+
+Nomeamos 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/2345cb87-1a22-4f84-8431-f0cd0060622e)
+
+Next
+
+Um resumo 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/76456983-dee3-40e1-9c17-347a52cb6d72)
+
+Next
+
+Finish
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/10df8440-9593-46ea-8eb4-27a3ad465ab7)
+
+Caso uma nova impressora seja adicionada na rede desse servidor, os drives já estão aqui
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/08c6e270-c7ba-4fdf-9df1-9c1e06f64920)
 
