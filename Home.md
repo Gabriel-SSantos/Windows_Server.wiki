@@ -630,3 +630,40 @@ Finalizamos o DHCP.
 
 ### AD DC
 
+Vamos para o último serviço de nosso servidor. 
+
+Vamos procurar pelo serviço Active Directory Domain Services
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/6820ec5e-6359-4e6e-a7c3-aaff3dabb4eb)
+
+Vamos seguir os passos de instalação costumeiros, não esqueçam de importar 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/492c1410-de51-488e-8272-aaa2f8eb045d)
+
+Vamos salvar e instalar. 
+
+Quando terminado, aparece um link 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/dc1240eb-e2e5-4e1b-9f91-1db88b10030a)
+
+"promover este servidor para controlador de domínio" 
+
+Vamos clicar nesse link.
+
+Temos a tela de configuração de domínio 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/f4c87a98-50d2-491e-9ccd-2fc5258631b3)
+
+Vamos criar o domínio, deixando a opção add a new forest (adicionar nova floresta) marcada.
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/7e133535-574b-4d9f-b3f3-c49cf346e0f4)
+
+Meu domínio ficou nomeado como GABRIEL.REDES 
+
+Next.
+
+Aqui configuraremos a confiança e compatibilidade com outros servidores de dentro do nosso domínio
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/9448ae55-f7dd-40cb-bb8c-dac637894b7e)
+
+Damos esse grau de conhecimento 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/e45d63e6-98c4-4467-a5c1-19cc9f3c3e2a)
+
+Devemos colocar uma senha, diferente da senha de logim do windows, **senha importante**
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/6b76b193-cdd2-4155-ac0a-26192f7a393c)
+
+
