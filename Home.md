@@ -666,4 +666,44 @@ Damos esse grau de conhecimento
 Devemos colocar uma senha, diferente da senha de logim do windows, **senha importante**
 ![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/6b76b193-cdd2-4155-ac0a-26192f7a393c)
 
+Next
 
+Estamos sem DNS, por agora vamos somente seguir
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/45bcc30f-ddcc-4362-ac62-19ee0f713ec7)
+
+Next
+
+Aqui é o nome que se apresenta o nosso domínio
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/1261f42b-26b1-49a4-8d60-abf2c8c50d57)
+
+Next
+
+Diretório de log
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/40653008-7245-47b6-879d-785a3b98f1e7)
+
+Next
+
+Resumo
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/b078931d-8f67-40db-b601-03343d5ffe63)
+
+Next
+
+Aqui ele verifica os pré-requisitos 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/7ab70d80-f708-4ef0-8431-5a16f357c939)
+
+Apesar de muitas mensagens de advertência, os pré-requisitos foram verificados com sucesso e estão ok, conforme ele informa na mensagem no início da tela e nesse final. 
+
+Podemos instalar.
+
+Após o fim da instalação, o servidor vai reiniciar, isso é necessário para aplicar o AD DC
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/8377696b-6643-4e98-9f8d-05dd0d6be590)
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/eb8826a8-8493-4718-9ceb-115e2025f074)
+
+Podemos ver que ele já aplicou o domínio.
+
+Nosso serviço já está disponível 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/6f5f2393-7c6c-4f87-a561-9600f4dcef98)
+
+ 
