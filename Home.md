@@ -703,7 +703,110 @@ Após o fim da instalação, o servidor vai reiniciar, isso é necessário para 
 
 Podemos ver que ele já aplicou o domínio.
 
-Nosso serviço já está disponível 
+Nosso serviço já está disponível, observe que DNS também foi instalado junto, é importante que ele seja instalado pelo AD, no nosso caso. 
 ![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/6f5f2393-7c6c-4f87-a561-9600f4dcef98)
 
- 
+Vamos verificar
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/bd8ba9b8-1cea-4fac-b732-e6a323c7ec20)
+
+O serviço deve apresentar essas pastas
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/2c157c11-6448-4bfa-81c3-7e4ebbf1b284)
+
+Aqui temos upd, tcp, host, isso faz com que nosso servidor se torne um servidor web. 
+
+Vamos adicionar um usuário, devemos ir em Active Directory Users and Computers 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/87cb4b0c-6849-4f03-85c4-302a7de30845)
+
+Navegamos até Users
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/45bc5800-77c0-4b2d-863b-73a7694b7354)
+
+Vamos criar uma pasta de setor para adicionar os nossos usuários lá dentro. 
+
+Clicamos com o botão direito na pasta raiz, depois em new, Organizational Unit 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/1547814f-a516-436b-b214-d7956de4ef97)
+
+Nossa primeira pasta é a da RECEPCAO
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/34eb6306-9e81-4b2c-90b8-72b6dae92510)
+
+Damos ok
+
+Repetimos o processo para a segunda pasta, TI
+
+Ficando dessa forma 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/84ab2477-0d6c-42c1-bbbd-1a1dff9716bb)
+
+Agora dentro dessas pastas, vamos criar os usuários
+
+Clicamos com o botão direito New -> user
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/c347f1c0-2744-4866-8149-0b01faba330a)
+
+Aqui podemos nomear nosso user
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/5d1048a0-137e-4c51-8ec4-d44a05879d1d)
+
+**Recomenda-se usar um sistema de identificação única para cada usuário**
+
+Preenchemos com um nome representativo 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/827d1d74-6d6a-4a31-bb01-c43808ca4541)
+
+Next
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/c6c7458f-4982-499f-b8e6-26d939931f91)
+
+Vamos dar um senha, **lembrando que o usuário deve saber dessa senha**. 
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/101cc6bb-9ad1-4ab3-a98b-bf2bbf348e69)
+
+Observe também a caixa de seleção marcada, indicando que o usuário poderá escolher uma outra senha no próximo login, é importante que os usuários decidam permanecer ou trocar de senha. 
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/edf2d1b4-3deb-45a0-83a3-e30d5f8efd35)
+
+Aqui um resumo. 
+
+Finish 
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/993791c1-e928-42ca-bd7d-3b8589fca245)
+
+
+Agora repetiremos o mesmo processo com o departamento de ti. 
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/6023363f-4538-46e6-bb72-73d51d8944bd)
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/cb4662d1-b116-4c66-a795-0f04178ab4c1)
+
+Aqui marcaremos uma caixa diferente, o setor de ti tem mais liberdade, eles podem estar presentes e escolher a senha direto. 
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/0728e91e-aa71-4c3a-8108-16b93559c848)
+
+Vamos agora configurar a conexão com as máquinas. 
+
+Devemos ir configurações de política de grupo 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/43b787ab-9623-4d9e-a29d-48fda58482ad)
+
+Devemos navegar até as nossas pastas
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/caaf713b-bee6-4195-b2ba-4fa4804f3e80)
+
+clicamos com o botão direito e Create a GPO
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/17db5539-6216-4fbf-9e44-43539f1437b4)
+
+Damos o nome de recepcao regras
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/e2bd4045-35b3-4737-b5a7-d3a4229d971b)
+
+Vamos clicar com o botão direito e edit
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/c5ed95b9-f748-40de-829c-69cb51708e78)
+
+Aqui podemos ver e configurar todas as regras do sistema desse usuário. 
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/d8dfb53d-5985-4a4e-940c-f7c3cdd79719)
+
+Devemos navegar pelas pastas para encontrar as regras específicas de cada parte, as regras podem limitar ou permitir ações do usuário nas máquinas, essa regra, por exemplo, se trata do usuário adicionar ou remover aplicativos, clicamos nela 2x
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/f2736e2e-6f40-4ffc-b670-72af1b80e148)
+Temos uma explicação da regra, lá em cima podemos deixar não configurada, ativada ou desativada 
+
+Irei apertar selecionar disable, depois apply e então ok. 
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/0cc4676c-6b16-47ae-b065-da056cbbfe69)
+
+Cada configuração depende do grupo de usuários destinados. 
+
+
