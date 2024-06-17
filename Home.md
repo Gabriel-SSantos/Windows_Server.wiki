@@ -1,5 +1,9 @@
 # WINDOWS SERVER 
-## Máquina virtual  
+## Introdução 
+
+Este é um trabalho da disciplina de redes II ministrada pelo professor 
+
+## Máquina virtual   
 ### Criando a máquina virtual 
 ### Conhecendo o ambiente 
 ## Configurando os serviços 
