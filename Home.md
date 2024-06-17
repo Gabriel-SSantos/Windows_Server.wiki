@@ -862,7 +862,8 @@ Podemos seguir esse mesmo modelo para outros setores, tudo depende da finalidade
 
 ## Conclusão 
 
-O trabalho para a disciplina de rede II se deu pela configuração de um servidor windows, foram configurados os serviços de 
+O trabalho para a disciplina de rede II se deu pela configuração de um servidor windows, foram configurados os serviços de IIS e FTP, Compartilhamento de Arquivos e Impressoras, DHCP e Active Directory (AD DC) & Acesso do Cliente. 
+Os exemplos feitos visam o aprendizado, foram feitos seguindo instruções em ambiente de sala de aula, algumas práticas podem variar em ambiente de produção, dependendo do modo de trabalho de cada empresa ou do objetivo de criação de cada servidor, mas até aqui foi fornecido uma base para a criação de um servidor eficiente e que cumpre o objetivo. 
 
 
 
