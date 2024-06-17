@@ -71,12 +71,16 @@ Será o local em que trabalharemos, ele abre automaticamente ao ligar a máquina
 
 ## Configurando os serviços 
 
-### IIS 
+### IIS e FTP
 #### Introdução 
 
 O IIS contém vários componentes que executam funções importantes para as funções de servidor Web e de aplicativos no Windows Server® 2008 (IIS 7.0) e no Windows Server 2008 R2 (IIS 7.5). Cada componente tem responsabilidades, como ouvir solicitações feitas ao servidor, gerenciar processos e ler arquivos de configuração. Esses componentes incluem ouvintes de protocolo, como HTTP.sys, e serviços, como o serviço WWW (Serviço de Publicação na World Wide Web) e o WAS (Serviço de Ativação de Processos do Windows).
 
 Fonte: https://learn.microsoft.com/pt-br/iis/get-started/introduction-to-iis/introduction-to-iis-architecture#introduction
+
+O FTP (File Transfer Protocol) permite que desenvolvedores de sites promovam mudanças de maneira conveniente e segura, mesmo que você tenha que transferir um grande número de arquivos. Em português, ele se traduz como Protocolo de Transferência de Arquivos.
+
+Fonte: https://www.hostinger.com.br/tutoriais/ftp-o-que-e-como-funciona 
 
 #### Instalação 
 
@@ -521,6 +525,13 @@ Terminamos as pastas compartilhadas
 
 ### Servidor de Impressão e Documentos 
 
+#### Introdução 
+
+Um servidor de impressão, conhecido também como "print server", é um dispositivo ou uma aplicação que conecta uma ou mais impressoras a uma rede de computadores. Isso facilita o acesso dos usuários da rede às impressoras, permitindo a execução de trabalhos de impressão de maneira eficiente e ordenada.
+
+Fonte: https://www.datastorage.com.br/post/servidor-de-impressao-ou-print-server#:~:text=Um%20servidor%20de%20impress%C3%A3o%2C%20conhecido,de%20maneira%20eficiente%20e%20ordenada.
+
+#### Instalação
 Vamos adicionar mais um serviço
 
 ![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/6bdd7c61-b075-41cf-98f0-86bd216e2bea)
@@ -549,6 +560,7 @@ Clicamos em Install
 Ao terminar teremos um novo serviço 
 ![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/13c1b4c3-7c57-4634-afab-ac6f043d331f)
 
+#### Configuração 
 Vamos configurar agora! 
 
 No menu tools procuramos por Print Management 
@@ -596,7 +608,13 @@ Caso uma nova impressora seja adicionada na rede desse servidor, os drives já e
 ![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/08c6e270-c7ba-4fdf-9df1-9c1e06f64920)
 
 ### DHCP 
-O DHCP é o serviço que entrega endereços de rede para as máquinas conectadas a ela. 
+#### Introdução
+
+O protocolo DHCP é um protocolo de cliente/servidor que fornece automaticamente um host IP (Protocolo de Internet) com seu endereço IP e outras informações de configuração relacionadas, como a máscara de sub-rede e o gateway padrão.
+
+Fonte: https://learn.microsoft.com/pt-br/windows-server/networking/technologies/dhcp/dhcp-top
+
+#### Instalação
 
 **Aviso** Deve-se ressaltar que não pode haver dois serviços DHCP numa mesma rede, portanto, desconecte-se da rede de internet para evitar que os pacotes DHCP sejam transmitidos para ela. 
 
@@ -624,6 +642,8 @@ Clicamos em commit para confirmar o que está sendo oferecido
 ![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/67a84287-ffe1-41ee-a371-409b47e55001)
 Close
 Close
+
+#### Configuração 
 
 Agora devemos configurar o novo serviço 
 ![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/b8370783-2733-48a0-99e4-55525a3d88e5)
@@ -711,6 +731,14 @@ Finalizamos o DHCP.
 
 Vamos para o último serviço de nosso servidor. 
 
+#### Introdução 
+
+Um diretório é uma estrutura hierárquica que armazena informações sobre os objetos na rede. Um serviço de diretório, como o AD DS (Active Directory Domain Services), fornece os métodos necessários para armazenar dados de diretório e disponibilizá-los para administradores e usuários de rede. Por exemplo, o AD DS armazena informações sobre contas de usuário, como nomes, senhas, números de telefone etc., e permite que outros usuários autorizados da mesma rede acessem essas informações.
+
+Fonte: https://learn.microsoft.com/pt-br/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview
+
+#### Instalação
+
 Vamos procurar pelo serviço Active Directory Domain Services
 ![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/6820ec5e-6359-4e6e-a7c3-aaff3dabb4eb)
 
@@ -792,6 +820,8 @@ O serviço deve apresentar essas pastas
 ![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/2c157c11-6448-4bfa-81c3-7e4ebbf1b284)
 
 Aqui temos upd, tcp, host, isso faz com que nosso servidor se torne um servidor web. 
+
+#### Configurações 
 
 Vamos adicionar um usuário, devemos ir em Active Directory Users and Computers 
 ![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/87cb4b0c-6849-4f03-85c4-302a7de30845)
