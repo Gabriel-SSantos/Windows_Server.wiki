@@ -809,4 +809,60 @@ Irei apertar selecionar disable, depois apply e então ok.
 
 Cada configuração depende do grupo de usuários destinados. 
 
+Uma configuração interessante de se colocar, são as auditorias 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/b6c43ba7-894b-430c-b72f-8b84f3ba35cc)
+
+Elas fazem um histórico das ações realizadas. 
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/ba327130-f4c0-42cc-98de-54694b3058cf)
+Para ativá-las, damos dois cliques e marcamos conforme a imagem, depois apertar em apply e dar ok 
+
+Repetir para todas 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/ebcf90c1-f57b-4d81-aaaa-71e11b105a6f)
+
+Vamos adicionar também dois logins interativo 
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/a8dbdb0e-1643-4ca5-b961-37ab60a7938b)
+
+Este permitirá criar um título visto no login 
+Mesmo procedimento 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/5d8719eb-acd6-49f7-99fd-7ee1bf65038c)
+
+O outro é este 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/6edbadc1-31ff-4be9-9d1e-2d4b72cf9883)
+
+Ele permite adicionar uma mensagem no início 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/a1249b86-c8f0-452e-96b9-832aad14f2a9)
+
+Pode ser configurado para dar instruções importantes sobre o servidor ou a empresa. 
+
+Vamos configurar regras para as senhas 
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/186ce6a5-b33e-4046-b543-5fb421b18fba)
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/29359b3c-d196-4f48-9c0b-f20a88329020)
+Quantas senhas manter no histórico 
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/1d980c76-ed82-4149-87a6-131ed0359b69)
+Idade máxima das senhas, em dias
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/696584b0-d36a-4027-8813-05dc2ae4acd4)
+Idade mínima
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/3de4579f-6cfa-402a-9a88-4f446ce42500)
+Quantidade de caracteres 
+
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/2af1e6aa-6ec6-4cae-be55-9c02de0eaebc)
+Exigir complexidade 
+
+Configuramos dessa forma
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/1664a8dc-e5b1-4dc3-ab3e-54078fc5b27b)
+
+Podemos seguir esse mesmo modelo para outros setores, tudo depende da finalidade do servidor. 
+
+## Conclusão 
+
+O trabalho para a disciplina de rede II se deu pela configuração de um servidor windows, foram configurados os serviços de 
+
+
 
