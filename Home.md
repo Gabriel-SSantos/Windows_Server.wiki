@@ -1,14 +1,84 @@
 # WINDOWS SERVER 
+
 ## Introdução 
 
-Este é um trabalho da disciplina de redes II ministrada pelo professor 
+Este é um trabalho da disciplina de redes de computadores II, ministrada pelo professor [Paulo Henrique S. Barbosa](https://github.com/agenteph). O objetivo do trabalho em questão é o desenvolvimento de um servidor usando o windows server, oferecendo os seguintes serviços IIS (web) & FTP, Compartilhamento de Arquivos, Impressoras, DHCP, Active Directory (AD DC) & Acesso do Cliente. 
 
-## Máquina virtual   
+O servidor foi feito usando o windows server 2016 via máquina virtual. 
+
+Aluno: Gabriel da Silva Santos
+Disciplina: Redes de Computadores
+Instituição: Instituto Federal de Educação, Ciência e Tecnologia do Maranhão 
+
+
+## Máquina virtual  
+
+Será usada a Virtual Box-7.0.16 
+ 
 ### Criando a máquina virtual 
+
+Nomearemos de windows server 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/421ecbe9-4c92-4445-ab73-3e097a7c8097)
+
+Próximo 
+
+Definiremos o usuário 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/797b6904-a1db-471a-906e-ee913ccabce2)
+
+Próximo 
+
+Configuraremos o hardware memória e processadores 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/fdce17c3-4a0c-4cba-bf94-e9c73b834113)
+
+Próximo 
+
+Vamos usar o espaço recomendado (Não que a máquina final chegará neste tamanho)
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/ea765513-eed2-4ba6-9e0f-4c84bcdfb440)
+
+Próximo 
+
+Um breve resumo e finalizamos 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/a10d8a16-0037-4024-a599-58a3c0db6af7)
+
+Ela iniciará automaticamente, caso não, dê dois cliques nela 
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/9995b6ec-a9d5-416c-b4da-b2744108681c)
+
+Ela começa o processo de instalação do windows 
+
+Passarei pelas telas mostrando o processo
+![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/bc71bd82-ebd6-4ec4-9ac1-3740fcbe882b)
+
+![Captura de tela de 2024-05-16 15-04-14](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/80d86ade-2e22-43ae-b816-33c97ac3e964)
+
+![Captura de tela de 2024-05-15 14-38-36](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/1bbe679b-6296-4d1d-a5bc-328fe5e02240)
+
+![Captura de tela de 2024-05-16 15-05-43](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/d963ea86-c798-48d9-951c-23604c09d8eb)
+
+![Captura de tela de 2024-05-16 15-07-49](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/7828e398-3ebb-4b00-ac37-8557fc4d12db)
+
+![Captura de tela de 2024-05-16 15-08-15](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/2cf6bbce-6137-45e1-9501-61302597c41f)
+
+
 ### Conhecendo o ambiente 
+
+![Captura de tela de 2024-05-16 15-09-43](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/e51771ce-30bd-4897-962d-131c190ac5a3)
+
+Menu, temos uma parte importante, Server Manager, será onde configuraremos os nossos serviços 
+
+![Captura de tela de 2024-05-16 15-09-52](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/fe5002f5-a100-49c1-b562-133e9ade8982)
+
+Será o local em que trabalharemos, ele abre automaticamente ao ligar a máquina, mas caso não ou caso seja fechado, pode ser encontrado no Menu. 
+
 ## Configurando os serviços 
 
 ### IIS 
+#### Introdução 
+
+O IIS contém vários componentes que executam funções importantes para as funções de servidor Web e de aplicativos no Windows Server® 2008 (IIS 7.0) e no Windows Server 2008 R2 (IIS 7.5). Cada componente tem responsabilidades, como ouvir solicitações feitas ao servidor, gerenciar processos e ler arquivos de configuração. Esses componentes incluem ouvintes de protocolo, como HTTP.sys, e serviços, como o serviço WWW (Serviço de Publicação na World Wide Web) e o WAS (Serviço de Ativação de Processos do Windows).
+
+Fonte: https://learn.microsoft.com/pt-br/iis/get-started/introduction-to-iis/introduction-to-iis-architecture#introduction
+
+#### Instalação 
 
 ![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/c4d060e8-fc8c-4459-9974-d27012caa1e2)
 No final da instalação clicaremos em close 
@@ -16,6 +86,8 @@ No final da instalação clicaremos em close
 ![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/450142ce-e3b1-45e3-9c99-6a3d65e7aa16)
 
 o serviço já fica disponível
+
+#### Configuração 
 
 Após isso vamos até o menu ferramentas (tools) 
 E procuramos por
@@ -271,7 +343,9 @@ Procuraremos pelo serviço File and Storage Services e seguiremos conforme a mar
 ![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/882b7280-c724-4ceb-a699-2a7037858320)
 
 File Server para gerenciar pastas compartilhadas e permitir o acesso remoto partir da rede
+
 File Server Resource Manager ele gera um app com ferramentas de gerenciamento 
+
 Os outros recursos são baseados em sistemas de arquivos distribuídos, marcamos apenas os de servidor de arquivo natural.
 
 Podemos seguir até a tela de instalação, apertando em Next para as telas que aparecerem.
@@ -345,6 +419,7 @@ Next
 
 ![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/27eab5e8-f89c-4e31-9ef1-08469063dab1)
 Aqui ele mostra as permissões de leitura, escrita e execução de pastas de cada grupo, por uma questão expansiva, alterar os grupos permitidos.
+
 clicamos em Custumize permissions
 Desfaremos as configurações clicando em disable inheritance
 ![image](https://github.com/Gabriel-SSantos/Windows_Server/assets/97918580/9a324369-8e07-4488-ac60-d4e44cdd02b6)
